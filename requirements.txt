@@ -1,0 +1,1 @@
+# No Python dependencies: analyzer, generator and tests are stdlib-only.
